@@ -11,8 +11,8 @@ Everything here is written independently with synthetic data. None of it is empl
 | Repository | What it shows |
 | --- | --- |
 | [sf-loan-onboarding-reference](https://github.com/itsmahi8519-creator/sf-loan-onboarding-reference) | Trigger framework, bulk-safe Apex, Queueable KYC callouts through a Named Credential, LWC with Jest tests, CI |
-
-More repositories (integration patterns, Agentforce custom actions, DevOps pipeline) are in progress.
+| [omnistudio-loan-prequal-sample](https://github.com/itsmahi8519-creator/omnistudio-loan-prequal-sample) | OmniStudio Remote Actions for OmniScripts and Integration Procedures, plus the full OmniScript / Data Mapper design |
+| [agentforce-service-actions](https://github.com/itsmahi8519-creator/agentforce-service-actions) | Agentforce Apex actions with code-level guardrails, user-mode security, topic instructions and test scenarios |
 
 ## Stack
 
